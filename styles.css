@@ -103,3 +103,10 @@ main.wrap { padding-top: 36px; }
 
 .site-foot { border-top: 1px solid var(--line); margin-top: 72px; padding: 20px 0; font-size: 13px; color: var(--mute); }
 @media (max-width: 640px) { .topbar { position: static; } }
+/* 總覽：五篇文章分組 */
+.cover h1 small { display: block; font: 700 18px/1.5 "Noto Sans TC", sans-serif; color: var(--mute); margin-top: 6px; }
+.pick-group { margin-bottom: 36px; }
+.pick-group .pick { margin-bottom: 0; }
+.pick-h { font: 700 21px/1.5 "Noto Serif TC", serif; margin: 0 0 12px; }
+.pick-no { display: block; font: 700 14px/1.6 "Noto Sans TC", sans-serif; color: var(--brick); letter-spacing: .06em; }
+.pick-group .small { margin: -6px 0 12px; }
